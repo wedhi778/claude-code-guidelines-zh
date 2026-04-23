@@ -1,12 +1,11 @@
 # 受 Karpathy 启发的 Claude Code 指南
 
-> 查看我的新项目 [Multica](https://github.com/multica-ai/multica) —— 一个用于运行和管理编码智能体的开源平台，支持可复用的技能。
->
-> 在 X 上关注我：[https://x.com/jiayuan_jy](https://x.com/jiayuan_jy)
-
 一个单一的 `CLAUDE.md` 文件，用于改善 Claude Code 的行为，源自 [Andrej Karpathy 的观察](https://x.com/karpathy/status/2015883857489522876) 关于 LLM 编码陷阱的总结。
 
 [English](./README.md) | 简体中文
+
+> 🇨🇳 **中文用户**：建议从 [`GUIDE.zh.md`](./GUIDE.zh.md)（新手指南）开始阅读。
+> 配套中文文档：[`CLAUDE.zh.md`](./CLAUDE.zh.md) · [`EXAMPLES.zh.md`](./EXAMPLES.zh.md) · [`CURSOR.zh.md`](./CURSOR.zh.md)
 
 ## 问题所在
 
